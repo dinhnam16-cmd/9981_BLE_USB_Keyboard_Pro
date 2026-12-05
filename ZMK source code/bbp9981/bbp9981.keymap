@@ -43,6 +43,7 @@
         };
     };
 
+
     behaviors {
         tdc_to_SYM: td_comma_to_layer {
             compatible = "zmk,behavior-tap-dance";
