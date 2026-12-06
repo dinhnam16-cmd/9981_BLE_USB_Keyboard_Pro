@@ -76,7 +76,8 @@
         compatible = "zmk,behavior-hold-tap";
         #binding-cells = <2>;
         flavor = "hold-preferred";      /* 单击优先 */
-        tapping-term-ms = <110>;       /* 长按阈值 */
+        tapping-term-ms = <200>;       /* 长按阈值 */
+quick-tap-ms = <0>;
         bindings = <&mo &sl>;          /* hold=MO, tap=SL */
         };
     };
